@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perritos Tiernos - Amor en 4 Patas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-paw"></i> Perritos Tiernos
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Inicio</a></li>
+            <li><a href="#gallery">Galería</a></li>
+            <li><a href="#care">Cuidados</a></li>
+            <li><a href="#adopt">Adopta</a></li>
+        </ul>
+        <button class="cta-btn"><i class="fas fa-heart"></i> Donar</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>¡El Mundo es Mejor con un Perrito!</h1>
+            <p>Descubre la ternura infinita de nuestros amigos peludos. Una dosis diaria de amor y colitas felices.</p>
+            <button class="explore-btn" onclick="scrollToGallery()">Ver Perritos <i
+                    class="fas fa-arrow-down"></i></button>
+        </div>
+    </header>
+
+    <!-- Puppy of the Day -->
+    <section class="featured-puppy">
+        <div class="container">
+            <h2 class="section-title">🌟 Perrito del Día 🌟</h2>
+            <div class="featured-card">
+                <div class="featured-img">
+                    <img src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Golden Retriever Puppy">
+                </div>
+                <div class="featured-info">
+                    <h3>Max, el Explorador</h3>
+                    <p class="breed">Golden Retriever • 3 Meses</p>
+                    <p class="bio">A Max le encanta perseguir mariposas y dormir siestas bajo el sol. ¡Es un experto en
+                        dar besitos!</p>
+                    <button class="like-btn" id="likeBtn"><i class="far fa-heart"></i> <span>Dar Amor</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Galería de Ternura</h2>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="sleepy">Dormilones</button>
+                <button class="filter-btn" data-filter="playful">Juguetones</button>
+                <button class="filter-btn" data-filter="tiny">Pequeñines</button>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Images injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-dog"></i> Perritos Tiernos
+            </div>
+            <p>Hecho con mucho <i class="fas fa-heart" style="color: #ff6b6b;"></i> para los amantes de los animales.
+            </p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
